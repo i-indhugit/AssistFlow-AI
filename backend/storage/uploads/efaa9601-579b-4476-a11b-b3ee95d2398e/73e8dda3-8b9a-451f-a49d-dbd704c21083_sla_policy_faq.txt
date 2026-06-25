@@ -1,0 +1,5 @@
+AssistFlow AI Enterprise SLA Policy:
+1. We guarantee a 99.9% monthly uptime for all cloud services.
+2. In the event uptime falls below 99.9% in a billing cycle, enterprise clients are eligible for a 15% credit refund on their next invoice.
+3. Standard support tickets are responded to within 4 hours. Critical tickets are responded to within 1 hour.
+4. This policy is governed by the laws of the State of California.

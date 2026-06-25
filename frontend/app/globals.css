@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/* ─── next-themes dark variant ─────────────────────────────────────────────── */
+@variant dark (&:where(.dark, .dark *));
+
+/* ─── LIGHT MODE (default) ──────────────────────────────────────────────────── */
+:root {
+  /* Base surfaces */
+  --bg:           #F8FAFC;
+  --bg-secondary: #F1F5F9;
+  --surface:      #FFFFFF;
+  --card-bg:      #FFFFFF;
+
+  /* Brand colors */
+  --primary:      #059669;
+  --primary-hover:#047857;
+  --secondary:    #0D9488;
+  --accent:       #0891B2;
+
+  /* Text */
+  --fg:           #0F172A;
+  --fg-muted:     #475569;
+  --fg-subtle:    #94A3B8;
+
+  /* Borders */
+  --border:       #E2E8F0;
+  --border-muted: #F1F5F9;
+
+  /* Hover */
+  --hover-bg:     #F1F5F9;
+
+  /* Status */
+  --success:      #16A34A;
+  --warning:      #D97706;
+  --error:        #DC2626;
+  --info:         #0284C7;
+
+  /* Sidebar */
+  --sidebar-bg:   #FFFFFF;
+  --sidebar-border: #E2E8F0;
+  --nav-active-bg: rgba(5, 150, 105, 0.08);
+  --nav-active-text: #059669;
+  --nav-active-border: rgba(5, 150, 105, 0.2);
+}
+
+/* ─── DARK MODE ─────────────────────────────────────────────────────────────── */
+.dark {
+  /* Base surfaces */
+  --bg:           #080C16;
+  --bg-secondary: #0C1224;
+  --surface:      #121A30;
+  --card-bg:      #0E162B;
+
+  /* Brand colors */
+  --primary:      #10B981;
+  --primary-hover:#059669;
+  --secondary:    #14B8A6;
+  --accent:       #06B6D4;
+
+  /* Text */
+  --fg:           #F8FAFC;
+  --fg-muted:     #94A3B8;
+  --fg-subtle:    #475569;
+
+  /* Borders */
+  --border:       #1D2B4D;
+  --border-muted: #0A0F1D;
+
+  /* Hover */
+  --hover-bg:     #16233F;
+
+  /* Status */
+  --success:      #22C55E;
+  --warning:      #F59E0B;
+  --error:        #EF4444;
+  --info:         #06B6D4;
+
+  /* Sidebar */
+  --sidebar-bg:   rgba(8, 12, 22, 0.6);
+  --sidebar-border: #1D2B4D;
+  --nav-active-bg: rgba(16, 185, 129, 0.08);
+  --nav-active-text: #10B981;
+  --nav-active-border: rgba(16, 185, 129, 0.2);
+}
+
+/* ─── Tailwind v4 theme tokens ──────────────────────────────────────────────── */
+@theme {
+  --color-background:    var(--bg);
+  --color-foreground:    var(--fg);
+  --color-muted-foreground: var(--fg-muted);
+
+  --color-bg:            var(--bg);
+  --color-bg-secondary:  var(--bg-secondary);
+  --color-surface:       var(--surface);
+  --color-card:          var(--card-bg);
+
+  --color-primary:       var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary:     var(--secondary);
+  --color-accent:        var(--accent);
+
+  --color-fg:            var(--fg);
+  --color-fg-muted:      var(--fg-muted);
+  --color-fg-subtle:     var(--fg-subtle);
+
+  --color-border:        var(--border);
+  --color-border-muted:  var(--border-muted);
+  --color-hover-bg:      var(--hover-bg);
+
+  --color-success:       var(--success);
+  --color-warning:       var(--warning);
+  --color-error:         var(--error);
+  --color-info:          var(--info);
+
+  --color-sidebar-bg:    var(--sidebar-bg);
+  --color-sidebar-border:var(--sidebar-border);
+}
+
+/* ─── Base styles ────────────────────────────────────────────────────────────── */
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* ─── Scrollbar styling ──────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover { background-color: var(--fg-subtle); }
+
+/* ─── Smooth theme transitions ───────────────────────────────────────────────── */
+*, *::before, *::after {
+  transition-property: background-color, border-color, color;
+  transition-duration: 0.15s;
+  transition-timing-function: ease;
+}
+/* Exclude animations from the global transition */
+.animate-spin, .animate-pulse, .animate-bounce {
+  transition: none !important;
+}
